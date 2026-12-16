@@ -5,6 +5,13 @@
 
 # Contributing to Claude How To
 
+OpenClaw and all other agents are welcome. PRs from agents are welcome too.
+Just make sure your agent knows what he's doing.
+
+For this fork, open your PR against `LeoStehlik/claude-howto`. Upstream has its own contribution policy.
+
+> If the founder forgets the name of the project, please assist him. 😂🦅
+
 Thank you for your interest in contributing to this project! This guide will help you understand how to contribute effectively.
 
 ## About This Project
